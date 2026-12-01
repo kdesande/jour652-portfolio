@@ -1,0 +1,103 @@
+<!doctype html>
+
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    
+    <title>Who decides what Maryland students read? | Karina de Sande</title>
+
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+  <!--Bootstrap stylesheet-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  
+    <!--My external stylesheet-->
+    <link href="style.css" rel="stylesheet" type="text/css">
+    <!--My JavaScript (pattern from the JOUR652 JavaScript demo)-->
+    <script src="base.js" defer></script>
+  
+  </head>
+
+  <body>
+    
+  <!--Bootstrap basic navbar start-->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">CNS | Multimedia</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#the-survey">The survey</a></li>
+            <li class="nav-item"><a class="nav-link" href="#the-map">The map</a></li>
+            <li class="nav-item"><a class="nav-link" href="#voices">Voices</a></li>
+            <li class="nav-item"><a class="nav-link" href="#whats-next">What's next</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  <!--Bootstrap basic navbar end-->
+
+  <!--Topper: full-width photo with headline on top (Additional Coding Techniques, slide 6)-->
+    <div class="hero-container">
+      <img src="banned-books-display.jpg" alt="Library table covered with challenged books, warning signs and yellow caution tape.">
+      <div class="hero-text"><div class="container narrow">
+        <h1 id="headline">Who decides what Maryland students read?</h1>
+        <p class="hero-subhead">School board candidates split on removing books from school libraries.</p>
+      </div></div>
+    </div>
+    <p class="hero-caption container narrow">A banned books display at Hackley Public Library in Muskegon, Michigan, during Banned Books Week. <span class="credit">Photo by Charles Hackey / Hackley Public Library, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></p>
+
+  <!--Bootstrap grid start-->
+    <div class="container narrow">
+        <!--Byline: the original reporters get credit-->
+        <p id="byline">By Adam Hudacek and Tolu Talabi, Capital News Service<br>Multimedia design by Karina de Sande</p>
+        <!--Story text: Capital News Service, used as published-->
+        <p>Colt Black is many things: a mortician, an emergency medical technician, a firefighter, a father, a husband and a candidate for the Frederick County Public School Board. He’s also a self-professed First Amendment absolutist.</p>
+        <p>So, when Black was asked about what material should be available to Frederick County students in their school libraries, his response followed suit.</p>
+        <p>“I don’t support book bans,” he said.</p>
+        <p>Yet like many Maryland school board candidates, Black’s detailed views on the book issue are nuanced. In his vision for Frederick County Public Schools, any book, whether it be instructional or recreational, would be reviewed in committee and public hearings before making its way onto school shelves.</p>
+        <p>“Books which contain extreme violence or are sexually explicit, which glorify these things with no academic value, should be removed,” Black said in response to a University of Maryland Local News Network questionnaire sent to all 109 school board candidates in the state. “All books, both instructional and library resources, should be reviewed by a committee and public comment accepted before allowing them or disallowing them in the educational setting.”</p>
+        <!--Key number from survey-->
+        <p class="big-number">74 of 109</p>
+        <p class="big-number-label">candidates answered the survey</p>
+        <!--Section 1: The survey-->
+        <section id="the-survey">
+          <h2 class="subheading">Where candidates stand on removing books</h2>
+          <p>Black’s support for such a process isn’t unique in his county, or Maryland at large. Asked in a Local News Network survey if they favored book bans, 38 of the 74 candidates who responded to the LNN questionnaire said they favor a policy in which professionals are involved in making sure books are age-appropriate. Another 19 strongly opposed book bans without citing policies for reviewing books.</p>
+          <!--Graphic 1: Datawrapper column chart-->
+          <div class="chart">
+            <iframe title="Half of Maryland school board candidates favor professional review of school books" aria-label="Column Chart" id="datawrapper-chart-NUG6r" src="https://datawrapper.dwcdn.net/NUG6r/1/" style="width: 0; min-width: 100% !important; border: none;" height="536" data-external="1"></iframe><script>(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
+          </div>
+          <!--Interactive buttons: pattern from the JOUR652 JavaScript demo (Dark Mode Toggle, Week 12)-->
+          <div class="survey-buttons">
+            <button type="button" class="survey-button" id="btn-review">Professional review</button>
+            <button type="button" class="survey-button" id="btn-oppose">Oppose bans</button>
+            <button type="button" class="survey-button" id="btn-removal">Open to removal</button>
+          </div>
+          <p class="survey-answer" id="survey-answer">Click a button to see what each group of candidates said.</p>
+          <p>“I will vote against book bans and the editing of curriculum based on personal beliefs,” said Sarah J. McDermott, who is running for the school board in Anne Arundel County’s District 4. “No topic should be banned from curriculum or libraries, provided that they are age appropriate, and I really trust our librarians and educators to determine that for their students.”</p>
+          <p>However, 17 candidates were open to banning books that parents find objectionable.</p>
+          <p>“I am running for the Board of Education because I would like to review our curriculum and establish age-appropriate educational materials for K-12 and eliminate any materials that sexualize children and are not appropriate for minors,” said Elena Brewer, a school board candidate from St. Mary’s County. Brewer is one of 19 candidates in the state that won an endorsement from the 1776 Project PAC, a conservative group whose founder, Ryan James Girdusky, says on the group website that he created the PAC after objecting to books on race issues that a teacher read to his godson’s class.</p>
+          </section>
+    </div> <!--end container div-->
+
+  <!--Bootstrap grid end-->
+
+  <!--Footer-->
+    <footer id="footer">
+      <p>© 2026 Karina de Sande | JOUR652</p>
+    </footer>
+      
+  <!--Bootstrap JavaScript-->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+ 
+  </body>
+
+</html>

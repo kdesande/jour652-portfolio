@@ -1,0 +1,253 @@
+/* Headline */
+#headline {
+    font-family: "Montserrat", sans-serif;
+    font-size: 3em;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Byline */
+#byline {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1em;
+    text-align: left;
+    color: #666666;
+}
+
+/* Story text */
+p {
+    font-family: "EB Garamond", serif;
+    font-size: 1.25em;
+    line-height: 1.8;
+}
+
+/* Subheading */
+.subheading {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.75em;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* Image caption and credit */
+figure {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+figure img {
+    width: 100%;
+}
+
+figcaption {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.85em;
+    margin-top: 8px;
+}
+
+.caption {
+    color: #2b2b2b;
+}
+
+.credit {
+    color: #666666;
+    font-style: italic;
+}
+
+/* Pull quote */
+.pull-quote {
+    font-family: "EB Garamond", serif;
+    font-size: 1.75em;
+    font-style: italic;
+    border-left: 5px solid #a84e2c;
+    padding-left: 25px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.quote-source {
+    display: block;
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.5em;
+    font-style: normal;
+    color: #666666;
+    margin-top: 10px;
+}
+
+/* Three column row */
+.three-columns {
+    margin-top: 40px;
+    text-align: center;
+}
+
+/* Footer */
+#footer {
+    background-color: #212529;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    margin-top: 60px;
+    text-align: center;
+}
+
+#footer p {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9em;
+    color: white;
+    margin: 0;
+}
+
+/* Topper: full-width photo with headline on top
+   Technique from "Additional Coding Techniques" slides (slide 6) */
+.hero-container {
+    position: relative;
+    border-bottom: 6px solid #F2B705;
+}
+
+.hero-container img {
+    width: 100%;
+    height: 75vh;
+    object-fit: cover;
+    object-position: center bottom;
+    display: block;
+}
+
+.hero-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 8rem 0 2rem 0;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.85));
+}
+
+.hero-text #headline {
+    color: #ffffff;
+    text-align: left;
+    margin: 0 0 0.5rem 0;
+}
+
+.hero-subhead {
+    color: #ffffff;
+    font-size: 1.25rem;
+    margin: 0;
+}
+
+.hero-text #headline,
+.hero-subhead {
+    text-shadow: 0 2px 6px rgba(0, 0, 0, 0.6);
+}
+
+.hero-caption {
+    font-size: 0.85rem;
+    color: #555555;
+    padding-top: 0.5rem;
+}
+
+/* Smaller screens: shorter photo and smaller headline */
+@media (max-width: 768px) {
+    .hero-container img {
+        height: 60vh;
+    }
+
+    .hero-text #headline {
+        font-size: 2rem;
+    }
+}
+
+/* Navbar uses the same font as the headline (max. 2 font families) */
+.navbar {
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Key number: "74 of 109" with a gold highlight, like the wireframe */
+.big-number {
+    font-family: "Montserrat", sans-serif;
+    font-size: 4rem;
+    font-weight: 700;
+    text-align: center;
+    margin: 2rem 0 0 0;
+    line-height: 1;
+}
+
+.big-number-label {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    text-align: center;
+    color: #555555;
+    margin-bottom: 2rem;
+}
+
+/* Narrow reading column: comfortable line length (60-80 characters) */
+.narrow {
+    max-width: 800px;
+}
+
+/* Survey buttons (interactive element)
+   Colors match the chart: black, gold and gray */
+.survey-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin: 1.5rem 0 1rem 0;
+}
+
+.survey-button {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    padding: 0.6rem 1.2rem;
+    border: none;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+.survey-button:hover {
+    opacity: 0.8;
+}
+
+#btn-review {
+    background-color: #222222;
+    color: #ffffff;
+}
+
+#btn-oppose {
+    background-color: #F2B705;
+    color: #222222;
+}
+
+#btn-removal {
+    background-color: #A8A29E;
+    color: #222222;
+}
+
+/* The selected button gets an outline 
+    ("button" added so this rule wins over Bootstrap's focus style) */
+button.survey-button.selected {
+    outline: 3px solid #222222;
+    outline-offset: 3px;
+}
+
+/* Answer box: its color changes smoothly to match the button clicked */
+.survey-answer {
+    font-style: italic;
+    padding: 0.75rem 1rem;
+    border-left: 6px solid #dddddd;
+    background-color: #f5f5f5;
+    transition: border-color 0.5s, background-color 0.5s;
+}
+
+.survey-answer.review {
+    border-left-color: #222222;
+    background-color: #ececec;
+}
+
+.survey-answer.oppose {
+    border-left-color: #F2B705;
+    background-color: #fdf3d0;
+}
+
+.survey-answer.removal {
+    border-left-color: #A8A29E;
+    background-color: #f1efee;
+}
