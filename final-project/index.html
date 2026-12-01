@@ -2,7 +2,7 @@
 
 <html lang="en">
 
-<head>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     
@@ -13,7 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400..800;1,400..800&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     
-  <!--Bootstrap stylesheet-->
+    <!--Bootstrap stylesheet-->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
   
     <!--My external stylesheet-->
@@ -25,7 +25,7 @@
 
   <body>
     
-  <!--Bootstrap basic navbar start-->
+    <!--Bootstrap basic navbar start-->
     <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
       <div class="container-fluid">
         <a class="navbar-brand" href="#">CNS | Multimedia</a>
@@ -37,14 +37,15 @@
             <li class="nav-item"><a class="nav-link" href="#the-survey">The survey</a></li>
             <li class="nav-item"><a class="nav-link" href="#the-map">The map</a></li>
             <li class="nav-item"><a class="nav-link" href="#voices">Voices</a></li>
-            <li class="nav-item"><a class="nav-link" href="#whats-next">What's next</a></li>
+            <li class="nav-item"><a class="nav-link" href="#whats-next">What’s next</a></li>
           </ul>
         </div>
       </div>
     </nav>
-  <!--Bootstrap basic navbar end-->
+    
+    <!--Bootstrap basic navbar end-->
 
-  <!--Topper: full-width photo with headline on top (Additional Coding Techniques, slide 6)-->
+    <!--Topper: full-width photo with headline on top (Additional Coding Techniques, slide 6)-->
     <div class="hero-container">
       <img src="banned-books-display.jpg" alt="Library table covered with challenged books, warning signs and yellow caution tape.">
       <div class="hero-text"><div class="container narrow">
@@ -54,7 +55,7 @@
     </div>
     <p class="hero-caption container narrow">A banned books display at Hackley Public Library in Muskegon, Michigan, during Banned Books Week. <span class="credit">Photo by Charles Hackey / Hackley Public Library, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></p>
 
-  <!--Bootstrap grid start-->
+    <!--Bootstrap grid start-->
     <div class="container narrow">
         <!--Byline: the original reporters get credit-->
         <p id="byline">By Adam Hudacek and Tolu Talabi, Capital News Service<br>Multimedia design by Karina de Sande</p>
@@ -76,6 +77,7 @@
             <iframe title="Half of Maryland school board candidates favor professional review of school books" aria-label="Column Chart" id="datawrapper-chart-NUG6r" src="https://datawrapper.dwcdn.net/NUG6r/1/" style="width: 0; min-width: 100% !important; border: none;" height="536" data-external="1"></iframe><script>(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>
           </div>
           <!--Interactive buttons: pattern from the JOUR652 JavaScript demo (Dark Mode Toggle, Week 12)-->
+          <p class="survey-prompt">Explore the three groups</p>
           <div class="survey-buttons">
             <button type="button" class="survey-button" id="btn-review">Professional review</button>
             <button type="button" class="survey-button" id="btn-oppose">Oppose bans</button>
@@ -98,7 +100,7 @@
             <li>“Identical” by Ellen Hopkins, a novel about a young woman sexually abused by her father.</li>
             <li>“Kingdom of Ash,” “House of Earth and Blood,” and “A Court of Frost and Starlight” – popular fantasy novels by Sarah J. Maas.</li>
           </ul>
-          <p>Meanwhile, Wicomico County banned “All Boys Aren’t Blue,” George M. Johnson’s  coming-of-age novel about a young queer boy. Frederick County banned Hopkins’ “Triangles,” which publisher Simon &amp; Schuster described as a “surprisingly erotic” novel that includes adultery about three women’s intersecting friendships.</p>
+          <p>Meanwhile, Wicomico County banned “All Boys Aren’t Blue,” George M. Johnson’s coming-of-age novel about a young queer boy. Frederick County banned Hopkins’ “Triangles,” which publisher Simon &amp; Schuster described as a “surprisingly erotic” novel that includes adultery about three women’s intersecting friendships.</p>
           <p>And Queen Anne’s County banned “Harbor Me,” Jacqueline Woodson’s novel about multicultural kids navigating their way through a multitude of problems, which was a New York Times Book Review’s “Kids Notables” selection for 2018.</p>
           <!--Graphic 2: Datawrapper map with sidebar (Bootstrap grid)-->
           <div class="row">
@@ -109,7 +111,7 @@
             <aside class="col-md-4">
               <div class="sidebar">
                 <h3>What the story doesn’t answer</h3>
-                 <ul>
+                <ul>
                   <li>Who trains school board members to judge which books are appropriate?</li>
                   <li>What do school librarians and teachers think of the candidates’ proposals?</li>
                   <li>How do child-development experts view students’ exposure to difficult topics?</li>
@@ -121,16 +123,62 @@
           </div>
           <p>With November’s school board elections approaching, the issue of book bans will once again appear on the ballot in the form of races between conservative candidates and their opponents. Candidates endorsed by the conservative 1776 Project PAC are running in nine Maryland counties.</p>
         </section>
+        <!--Section 3: Voices-->
+        <section id="voices">
+          <h2 class="subheading">Who should decide what students read?</h2>
+          <!--Pull quote-->
+          <blockquote class="pull-quote">“I really trust our librarians and educators to determine that for their students.”<span class="quote-source">— Sarah J. McDermott, school board candidate, Anne Arundel County</span></blockquote>
+          <h3 class="story-subhead">The Carroll County precedent</h3>
+          <p>In Maryland’s largely liberal central corridor, Carroll County has always been an outlier. Jutting southward from the Mason-Dixon line, it’s surrounded by liberal enclaves and Frederick County, a former Republican stronghold that flipped blue in the 2020 presidential election for the first time since 1964.</p>
+          <p>As demographics shift and the Democratic party strengthens its regional claim, Carroll County remains stubbornly independent. While it isn’t uncommon to have a couple of books challenged over the course of a year, Carroll County’s 21 permanent removals drew headlines earlier this year.</p>
+          <p>One of the county’s board of education candidates, Amanda Jozkowski, said she opposes such actions.</p>
+          <p>“While there may be rare instances where a book is deemed unsuitable for the school library, these decisions should be based on clear, consistent criteria focused on educational value, not on censorship or ideological preferences,” she said in responding to the candidate questionnaire.</p>
+          <p>Jozkowski said Carroll County is a proving ground for conservative policies – especially within schools. She noted that the county has a large and active Moms for Liberty chapter that is helping chapters in other counties. Moms for Liberty, a conservative group that stresses parents’ rights, burst onto the scene in 2021 and has led the fight for book bans in many school districts.</p>
+          <p>To offer a different future for Carroll County educators and students, Jozkowski is collaborating with fellow board candidate Muri Lynn Dueppen on the Slate for Student Success, a joint candidacy that highlights the pair’s shared values and encourages voters to mark their names at the top of November’s ballot. On its website, opposition to book banning is listed as one of the pair’s core values.</p>
+          <p>Jozkowski hopes that voters see her as an alternative to the conservative candidates she opposes. She said she believes that many Carroll County residents are tired of the “politically motivated orientation” of the current school board.</p>
+          <p>But, in a county that hasn’t voted for a Democratic presidential candidate in 60 years, her success is far from guaranteed. Among her challengers is Kristen Zihmer, a 38-year-old small business owner who called herself a “conservative lifelong resident” of Carroll County and who, according to the Baltimore Sun, has been endorsed by Moms for Liberty.</p>
+          <p>Zihmer listed Ronald Reagan as the political figure she admired most and said: “My goal is to uphold the family and community values that make our county exceptional.” Asked about book bans, she said: “When materials are open to question, I default to parental consent…I would state unequivocally that I do not condone materials that are sexually gratuitous in nature or feature extreme sexual content.”</p>
+          <h3 class="story-subhead">A debate in Howard County</h3>
+          <p>In March, the Howard County chapter of Moms for Liberty laid out plans for its latest initiative: the elimination of 46 books from Howard County Public Schools’ shelves, following in Carroll County’s footsteps.</p>
+          <p>While the chapter’s measures have failed thus far, one of its early supporters is now running for a spot on the county’s board of education. Trent Kittleman, a former state delegate who lost re-election in 2022, requested to be taken off the Moms for Liberty rolls when she began her school board campaign, Baltimore Fishbowl reported in March.</p>
+          <p>But her views on the issue remain staunchly conservative. She decried a 2021 ban on six Dr. Seuss books with harmful stereotypes, but she remains concerned about other kinds of books.</p>
+          <p>“The misnomer ‘book banning’ being criticized these days is an effort by many parents to have certain books removed from school libraries due to what they consider explicitly sexual content,” Kittleman said in response to a Local News Network questionnaire. “It is not unreasonable to have explicitly sexual content ‘that serves no redeeming social purpose,’ removed from the schools.”</p>
+          <p>Kittleman offers the Democratic stronghold a new vision for its public schools, one in line with the Republican values she touted during her eight years in the Maryland House of Delegates. One of her opponents, incumbent Jen Mallo, offers the opposite.</p>
+          <p>“A diverse and inclusive set of library books are critical to have in our schools,” said Mallo, who chairs the Howard County Board of Education. “We need to actively work to include these materials despite extremist fear mongering and demands for removal.”</p>
+          <!--Photo 2: protest-->
+          <figure>
+            <img src="book-ban-protest.jpg" alt="Protesters holding handmade signs against book bans outside the Georgia Capitol.">
+            <figcaption><span class="caption">Protesters rally against school book bans at the Georgia Capitol in Atlanta in February 2022. In Maryland, Harford County residents held rallies and read-ins in 2025 after the school board removed the graphic novel “Flamer.”</span> <span class="credit">Photo by John Ramspott, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+          </figure>
+          <h3 class="story-subhead">The issue goes to court</h3>
+          <p>Montgomery County’s battle between conservative parents and school board members looks a little different than those in the rest of the state. In September, a group of parents filed a petition asking that the Supreme Court review the school board’s refusal to allow parents to opt their elementary children out of classes using LGBTQ+ books, citing a violation of their First Amendment rights.</p>
+          <p>The books are part of the district’s effort to be more inclusive by adding titles with LGBTQ+ characters in their kindergarten through 12th-grade curriculum.</p>
+          <p>Brenda M. Diaz, one of the county’s school board candidates, is siding with those parents.</p>
+          <p>Diaz, a social studies teacher at Fusion Global Academy with more than 20 years of education experience, said that since Maryland state law allows parents to request exemptions for their children from certain portions of the sex education curriculum, she would extend these same rights to parents for books their children can access.</p>
+          <p>“Each school should be able to determine with their body of parents which books should be removed,” she said in her response to the LNN candidate questionnaire.</p>
+          <p>Yet Lynne Harris, a board member running for re-election in Montgomery County, believes public opinion shouldn’t be a factor when determining which books students can access.</p>
+          <p>Harris, currently the vice president of the Montgomery County Board of Education, strongly supports the county’s LGBTQ+ curriculum.</p>
+          <p>“If families want to restrict the books their students read, they have many avenues to do that,” Harris told the Local News Network in August, “but imposing these choices and personal judgments on thousands of others is not appropriate.”</p>
+          <!--Editor's note-->
+          <p class="editors-note">Editor’s note: This version corrects the title of George M. Johnson’s book “All Boys Aren’t Blue” and fixes minor punctuation errors in the original story.</p>
+        </section>
+        <!--Section 4: What’s next (update written by Karina de Sande)-->
+        <section id="whats-next">
+          <h2 class="subheading">What’s next</h2>
+          <p>Since this story was published, Maryland’s 2024 Freedom to Read Act has faced its first tests. In Harford County, the school board removed the graphic novel “Flamer” in 2025 after a review committee of teachers and students voted to keep it. The State Board of Education reversed that decision, and in October 2026 a circuit judge ordered the book returned to library shelves. In Somerset County, a 2026 policy that moves young adult books out of reach of students under 18 is under appeal at the State Board.</p>
+        </section>
     </div> <!--end container div-->
 
-  <!--Bootstrap grid end-->
+    <!--Bootstrap grid end-->
 
-  <!--Footer-->
+    <!--Footer-->
     <footer id="footer">
-      <p>© 2026 Karina de Sande | JOUR652</p>
+      <p><strong>Sources:</strong> Capital News Service; University of Maryland Local News Network candidate survey; PEN America; Maryland Matters; The Baltimore Banner</p>
+      <p><strong>Credits:</strong> Story by Adam Hudacek and Tolu Talabi, Capital News Service. Photos by Charles Hackey / Hackley Public Library and John Ramspott, CC BY 2.0. Charts made with Datawrapper.</p>
+      <p>Reimagined by Karina de Sande | JOUR652 | © 2026</p>
     </footer>
       
-  <!--Bootstrap JavaScript-->
+    <!--Bootstrap JavaScript-->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
  
   </body>

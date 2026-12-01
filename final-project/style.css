@@ -61,7 +61,7 @@ figcaption {
     font-family: "EB Garamond", serif;
     font-size: 1.75em;
     font-style: italic;
-    border-left: 5px solid #a84e2c;
+    border-left: 6px solid #F2B705;
     padding-left: 25px;
     margin-top: 40px;
     margin-bottom: 40px;
@@ -74,12 +74,6 @@ figcaption {
     font-style: normal;
     color: #666666;
     margin-top: 10px;
-}
-
-/* Three column row */
-.three-columns {
-    margin-top: 40px;
-    text-align: center;
 }
 
 /* Footer */
@@ -95,7 +89,8 @@ figcaption {
     font-family: "Montserrat", sans-serif;
     font-size: 0.9em;
     color: white;
-    margin: 0;
+    max-width: 800px;
+    margin: 0 auto 0.5rem auto;
 }
 
 /* Topper: full-width photo with headline on top
@@ -191,11 +186,21 @@ figcaption {
 
 /* Survey buttons (interactive element)
    Colors match the chart: black, gold and gray */
-.survey-buttons {
+.survey-prompt {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #555555;
+    margin: 2.5rem 0 0 0;
+}
+
+   .survey-buttons {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
-    margin: 1.5rem 0 1rem 0;
+    margin: 0.5rem 0 1rem 0;
 }
 
 .survey-button {
@@ -204,6 +209,7 @@ figcaption {
     padding: 0.6rem 1.2rem;
     border: none;
     cursor: pointer;
+    flex: 1;
     transition: opacity 0.3s;
 }
 
@@ -226,8 +232,8 @@ figcaption {
     color: #222222;
 }
 
-/* The selected button gets an outline 
-    ("button" added so this rule wins over Bootstrap's focus style) */
+/* The selected button gets an outline
+   ("button" added so this rule wins over Bootstrap's focus style) */
 button.survey-button.selected {
     outline: 3px solid #222222;
     outline-offset: 3px;
@@ -288,4 +294,24 @@ section li {
 
 .sidebar ul {
     margin-bottom: 0;
+}
+
+/* Subheads from the original story, inside the Voices section */
+.story-subhead {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.35em;
+    font-weight: 700;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+/* Editor's note at the end of the story */
+.editors-note {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9em;
+    font-style: italic;
+    color: #555555;
+    border-top: 1px solid #dddddd;
+    padding-top: 1em;
+    margin-top: 2rem;
 }
