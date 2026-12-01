@@ -161,7 +161,7 @@ figcaption {
     font-family: "Montserrat", sans-serif;
 }
 
-/* Key number: "74 of 109" with a gold highlight, like the wireframe */
+/* Key number from the survey, with gold highlighter band (as in the wireframe) */
 .big-number {
     font-family: "Montserrat", sans-serif;
     font-size: 4rem;
@@ -169,6 +169,11 @@ figcaption {
     text-align: center;
     margin: 2rem 0 0 0;
     line-height: 1;
+}
+
+.gold-highlight {
+    background: linear-gradient(to bottom, transparent 55%, #F2B705 55%, #F2B705 80%, transparent 80%);
+    padding: 0 0.3em;
 }
 
 .big-number-label {
@@ -257,4 +262,30 @@ section li {
     font-family: "EB Garamond", serif;
     font-size: 1.25em;
     line-height: 1.8;
+}
+
+/* Sidebar next to the map */
+.sidebar {
+    background-color: #f5f5f5;
+    border-top: 6px solid #F2B705;
+    padding: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.sidebar h3 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.1rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.sidebar li {
+    font-family: "Montserrat", sans-serif;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    margin-bottom: 0.6rem;
+}
+
+.sidebar ul {
+    margin-bottom: 0;
 }
