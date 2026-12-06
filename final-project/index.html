@@ -28,7 +28,7 @@
   <!--Bootstrap basic navbar start-->
   <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
     <div class="container-fluid">
-      <a class="navbar-brand" href="#">CNS | Multimedia</a>
+      <a class="navbar-brand" href="https://cnsmaryland.org/" target="_blank" rel="noopener">CNS | Multimedia</a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
         <span class="navbar-toggler-icon"></span>
       </button>
@@ -38,6 +38,7 @@
           <li class="nav-item"><a class="nav-link" href="#the-map">The map</a></li>
           <li class="nav-item"><a class="nav-link" href="#voices">Voices</a></li>
           <li class="nav-item"><a class="nav-link" href="#whats-next">What’s next</a></li>
+          <li class="nav-item"><a class="nav-link" href="https://cnsmaryland.org/2024/10/21/support-for-book-bans-varies-in-maryland-school-board-races/" target="_blank" rel="noopener">Original story</a></li>
         </ul>
       </div>
     </div>
@@ -45,7 +46,7 @@
   <!--Bootstrap basic navbar end-->
 
   <!--Topper: full-width photo with headline on top (Additional Coding Techniques, slide 6)-->
-  <div class="hero-container">
+  <header class="hero-container">
     <img src="banned-books-display.jpg" alt="Library table covered with challenged books, warning signs and yellow caution tape.">
     <div class="hero-text">
       <div class="container narrow">
@@ -53,13 +54,13 @@
         <p class="hero-subhead">School board candidates split on removing books from school libraries.</p>
       </div>
     </div>
-  </div>
-  <p class="hero-caption container narrow">A banned books display at Hackley Public Library in Muskegon, Michigan, during Banned Books Week. <span class="credit">Photo by Charles Hackey / Hackley Public Library, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></p>
+  </header>
+  <p class="hero-caption container narrow">A banned books display at Hackley Public Library in Muskegon, Michigan, during Banned Books Week. <span class="credit">Photo by Charles Hackey / Hackley Public Library, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></span></p>
 
-  <!--Bootstrap grid start-->
-  <div class="container narrow">
+  <!--Main story start-->
+  <main class="container narrow">
     <!--Byline: the original reporters get credit-->
-    <p id="byline">By Adam Hudacek and Tolu Talabi, Capital News Service<br>Multimedia design by Karina de Sande</p>
+    <p id="byline">By Adam Hudacek and Tolu Talabi, Capital News Service | Originally published Oct. 21, 2024<br>Multimedia design by Karina de Sande</p>
     <!--Story text: Capital News Service, used as published-->
     <p>Colt Black is many things: a mortician, an emergency medical technician, a firefighter, a father, a husband and a candidate for the Frederick County Public School Board. He’s also a self-professed First Amendment absolutist.</p>
     <p>So, when Black was asked about what material should be available to Frederick County students in their school libraries, his response followed suit.</p>
@@ -67,17 +68,12 @@
     <p>Yet like many Maryland school board candidates, Black’s detailed views on the book issue are nuanced. In his vision for Frederick County Public Schools, any book, whether it be instructional or recreational, would be reviewed in committee and public hearings before making its way onto school shelves.</p>
     <p>“Books which contain extreme violence or are sexually explicit, which glorify these things with no academic value, should be removed,” Black said in response to a University of Maryland Local News Network questionnaire sent to all 109 school board candidates in the state. “All books, both instructional and library resources, should be reviewed by a committee and public comment accepted before allowing them or disallowing them in the educational setting.”</p>
     <!--Key number from survey-->
-    <p class="big-number"><span class="gold-highlight">74 of 109</span></p>
-    <p class="big-number-label">candidates answered the survey</p>
+    <p class="big-number"><span class="gold-highlight">68%</span></p>
+    <p class="big-number-label">of school board candidates (74 of 109) answered the survey</p>
     <!--Section 1: The survey-->
     <section id="the-survey">
       <h2 class="subheading">Where candidates stand on removing books</h2>
       <p>Black’s support for such a process isn’t unique in his county, or Maryland at large. Asked in a Local News Network survey if they favored book bans, 38 of the 74 candidates who responded to the LNN questionnaire said they favor a policy in which professionals are involved in making sure books are age-appropriate. Another 19 strongly opposed book bans without citing policies for reviewing books.</p>
-      <!--Graphic 1: Datawrapper column chart-->
-      <div class="chart">
-        <iframe title="Half of Maryland school board candidates favor professional review of school books" aria-label="Column Chart" id="datawrapper-chart-NUG6r" src="https://datawrapper.dwcdn.net/NUG6r/1/" style="width: 0; min-width: 100% !important; border: none;" height="536" data-external="1"></iframe>
-        <script>(function () { function e() { window.addEventListener(`message`, function (e) { if (e.data[`datawrapper-height`] !== void 0) { var t = document.querySelectorAll(`iframe`); for (var n in e.data[`datawrapper-height`]) for (var r = 0, i; i = t[r]; r++)if (i.contentWindow === e.source) { var a = e.data[`datawrapper-height`][n] + `px`; i.style.height = a } } }) } e() })();</script>
-      </div>
       <!--Interactive buttons: pattern from the JOUR652 JavaScript demo (Dark Mode Toggle, Week 12)-->
       <p class="survey-prompt">Explore the three groups</p>
       <div class="survey-buttons">
@@ -85,22 +81,26 @@
         <button type="button" class="survey-button" id="btn-oppose">Oppose bans</button>
         <button type="button" class="survey-button" id="btn-removal">Open to removal</button>
       </div>
+      <p class="survey-answer" id="survey-answer">Click a button to see what each group of candidates said.</p>
       <!--Bookshelf: one book for each of the 74 candidates who answered (inspired by The Washington Post birds graphic)-->
       <div class="shelf" id="shelf" role="img" aria-label="A shelf of 74 books, one for each candidate who answered the survey">
-        <!--38 Professional review-->
-        <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
-        <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
-        <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
-        <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
-        <!--19 Oppose bans-->
-        <span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span>
-        <span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span>
-        <!--17 Open to removal-->
-        <span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span>
-        <span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span>
+        <div class="shelf-row">
+          <!--38 Professional review-->
+          <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
+          <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
+          <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
+          <span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span><span class="book review"></span>
+        </div>
+        <div class="shelf-row">
+          <!--19 Oppose bans-->
+          <span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span>
+          <span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span><span class="book oppose"></span>
+          <!--17 Open to removal-->
+          <span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span>
+          <span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span><span class="book removal"></span>
+        </div>
       </div>
       <p class="shelf-caption">Each book represents one of the 74 candidates who answered the survey.</p>
-      <p class="survey-answer" id="survey-answer">Click a button to see what each group of candidates said.</p>
       <p>“I will vote against book bans and the editing of curriculum based on personal beliefs,” said Sarah J. McDermott, who is running for the school board in Anne Arundel County’s District 4. “No topic should be banned from curriculum or libraries, provided that they are age appropriate, and I really trust our librarians and educators to determine that for their students.”</p>
       <p>However, 17 candidates were open to banning books that parents find objectionable.</p>
       <p>“I am running for the Board of Education because I would like to review our curriculum and establish age-appropriate educational materials for K-12 and eliminate any materials that sexualize children and are not appropriate for minors,” said Elena Brewer, a school board candidate from St. Mary’s County. Brewer is one of 19 candidates in the state that won an endorsement from the 1776 Project PAC, a conservative group whose founder, Ryan James Girdusky, says on the group website that he created the PAC after objecting to books on race issues that a teacher read to his godson’s class.</p>
@@ -119,25 +119,12 @@
       </ul>
       <p>Meanwhile, Wicomico County banned “All Boys Aren’t Blue,” George M. Johnson’s coming-of-age novel about a young queer boy. Frederick County banned Hopkins’ “Triangles,” which publisher Simon &amp; Schuster described as a “surprisingly erotic” novel that includes adultery about three women’s intersecting friendships.</p>
       <p>And Queen Anne’s County banned “Harbor Me,” Jacqueline Woodson’s novel about multicultural kids navigating their way through a multitude of problems, which was a New York Times Book Review’s “Kids Notables” selection for 2018.</p>
-      <!--Graphic 2: Datawrapper map with sidebar (Bootstrap grid)-->
-      <div class="row">
-        <div class="col-md-8 chart">
-          <iframe title="Book removals have reached at least four Maryland school systems" aria-label="Choropleth map" id="datawrapper-chart-7638r" src="https://datawrapper.dwcdn.net/7638r/2/" style="width: 0; min-width: 100% !important; border: none;" height="503" data-external="1"></iframe>
-          <script>(function () { function e() { window.addEventListener(`message`, function (e) { if (e.data[`datawrapper-height`] !== void 0) { var t = document.querySelectorAll(`iframe`); for (var n in e.data[`datawrapper-height`]) for (var r = 0, i; i = t[r]; r++)if (i.contentWindow === e.source) { var a = e.data[`datawrapper-height`][n] + `px`; i.style.height = a } } }) } e() })();</script>
-        </div>
-        <!--Sidebar-->
-        <aside class="col-md-4">
-          <div class="sidebar">
-            <h3>What the story doesn’t answer</h3>
-            <ul>
-              <li>Who trains school board members to judge which books are appropriate?</li>
-              <li>What do school librarians and teachers think of the candidates’ proposals?</li>
-              <li>How do child-development experts view students’ exposure to difficult topics?</li>
-              <li>What do students want from their school libraries?</li>
-              <li>Which books were challenged in each county, and why?</li>
-            </ul>
-          </div>
-        </aside>
+      <!--Graphic: Datawrapper map (full column width)-->
+      <div class="chart">
+        <h3 class="chart-title">Book removals have reached at least four Maryland school systems</h3>
+        <p class="chart-description">Counties highlighted in gold are where school officials removed or restricted library books, 2023–2026. Hover over or tap a county for details.</p>
+        <iframe title="Book removals have reached at least four Maryland school systems" aria-label="Choropleth map" id="datawrapper-chart-7638r" src="https://datawrapper.dwcdn.net/7638r/3/" style="width: 0; min-width: 100% !important; border: none;" height="397" data-external="1"></iframe>
+        <script>(function () { function e() { window.addEventListener(`message`, function (e) { if (e.data[`datawrapper-height`] !== void 0) { var t = document.querySelectorAll(`iframe`); for (var n in e.data[`datawrapper-height`]) for (var r = 0, i; i = t[r]; r++)if (i.contentWindow === e.source) { var a = e.data[`datawrapper-height`][n] + `px`; i.style.height = a } } }) } e() })();</script>
       </div>
       <p>With November’s school board elections approaching, the issue of book bans will once again appear on the ballot in the form of races between conservative candidates and their opponents. Candidates endorsed by the conservative 1776 Project PAC are running in nine Maryland counties.</p>
     </section>
@@ -156,6 +143,19 @@
       <p>Jozkowski hopes that voters see her as an alternative to the conservative candidates she opposes. She said she believes that many Carroll County residents are tired of the “politically motivated orientation” of the current school board.</p>
       <p>But, in a county that hasn’t voted for a Democratic presidential candidate in 60 years, her success is far from guaranteed. Among her challengers is Kristen Zihmer, a 38-year-old small business owner who called herself a “conservative lifelong resident” of Carroll County and who, according to the Baltimore Sun, has been endorsed by Moms for Liberty.</p>
       <p>Zihmer listed Ronald Reagan as the political figure she admired most and said: “My goal is to uphold the family and community values that make our county exceptional.” Asked about book bans, she said: “When materials are open to question, I default to parental consent…I would state unequivocally that I do not condone materials that are sexually gratuitous in nature or feature extreme sexual content.”</p>
+      <!--Sidebar: unanswered questions and missing voices-->
+      <aside>
+        <div class="sidebar">
+          <h3>Voices missing from the story</h3>
+          <ul>
+            <li>Who trains school board members to judge which books are appropriate?</li>
+            <li>What do school librarians and teachers think of the candidates’ proposals?</li>
+            <li>How do child-development experts view students’ exposure to difficult topics?</li>
+            <li>What do students want from their school libraries?</li>
+            <li>What do the parents who challenged books want removed, and why?</li>
+          </ul>
+        </div>
+      </aside>
       <h3 class="story-subhead">A debate in Howard County</h3>
       <p>In March, the Howard County chapter of Moms for Liberty laid out plans for its latest initiative: the elimination of 46 books from Howard County Public Schools’ shelves, following in Carroll County’s footsteps.</p>
       <p>While the chapter’s measures have failed thus far, one of its early supporters is now running for a spot on the county’s board of education. Trent Kittleman, a former state delegate who lost re-election in 2022, requested to be taken off the Moms for Liberty rolls when she began her school board campaign, Baltimore Fishbowl reported in March.</p>
@@ -166,7 +166,7 @@
       <!--Photo 2: protest-->
       <figure>
         <img src="book-ban-protest.jpg" alt="Protesters holding handmade signs against book bans outside the Georgia Capitol.">
-        <figcaption><span class="caption">Protesters rally against school book bans at the Georgia Capitol in Atlanta in February 2022. In Maryland, Harford County residents held rallies and read-ins in 2025 after the school board removed the graphic novel “Flamer.”</span> <span class="credit">Photo by John Ramspott, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></span></figcaption>
+        <figcaption><span class="caption">Protesters rally against school book bans at the Georgia Capitol in Atlanta in February 2022. In Maryland, Harford County residents held rallies and read-ins in 2025 after the school board removed the graphic novel “Flamer.”</span> <span class="credit">Photo by John Ramspott, <a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noopener">CC BY 2.0</a></span></figcaption>
       </figure>
       <h3 class="story-subhead">The issue goes to court</h3>
       <p>Montgomery County’s battle between conservative parents and school board members looks a little different than those in the rest of the state. In September, a group of parents filed a petition asking that the Supreme Court review the school board’s refusal to allow parents to opt their elementary children out of classes using LGBTQ+ books, citing a violation of their First Amendment rights.</p>
@@ -185,14 +185,14 @@
       <h2 class="subheading">What’s next</h2>
       <p>Since this story was published, Maryland’s 2024 Freedom to Read Act has faced its first tests. In Harford County, the school board removed the graphic novel “Flamer” in 2025 after a review committee of teachers and students voted to keep it. The State Board of Education reversed that decision, and in October 2026 a circuit judge ordered the book returned to library shelves. In Somerset County, a 2026 policy that moves young adult books out of reach of students under 18 is under appeal at the State Board.</p>
     </section>
-  </div> <!--end container div-->
+  </main> <!--end main-->
 
-  <!--Bootstrap grid end-->
+  <!--Main story end-->
 
   <!--Footer-->
   <footer id="footer">
     <p><strong>Sources:</strong> Capital News Service; University of Maryland Local News Network candidate survey; PEN America; Maryland Matters; The Baltimore Banner</p>
-    <p><strong>Credits:</strong> Story by Adam Hudacek and Tolu Talabi, Capital News Service. Photos by Charles Hackey / Hackley Public Library and John Ramspott, CC BY 2.0. Charts made with Datawrapper.</p>
+    <p><strong>Credits:</strong> Story by Adam Hudacek and Tolu Talabi, Capital News Service. Photos by Charles Hackey / Hackley Public Library and John Ramspott, CC BY 2.0. Map made with Datawrapper.</p>
     <p>Reimagined by Karina de Sande | JOUR652 | © 2026</p>
   </footer>
 

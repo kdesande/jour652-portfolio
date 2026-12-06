@@ -56,6 +56,10 @@ figcaption {
     font-style: italic;
 }
 
+.credit a {
+    color: #666666;
+}
+
 /* Pull quote */
 .pull-quote {
     font-family: "EB Garamond", serif;
@@ -125,7 +129,7 @@ figcaption {
 
 .hero-subhead {
     color: #ffffff;
-    font-size: 1.25rem;
+    font-size: 1.6rem;
     margin: 0;
 }
 
@@ -135,6 +139,7 @@ figcaption {
 }
 
 .hero-caption {
+    font-family: "Montserrat", sans-serif;
     font-size: 0.85rem;
     color: #555555;
     padding-top: 0.5rem;
@@ -148,6 +153,10 @@ figcaption {
 
     .hero-text #headline {
         font-size: 2rem;
+    }
+
+    .hero-subhead {
+        font-size: 1.2rem;
     }
 }
 
@@ -167,7 +176,7 @@ figcaption {
 }
 
 .gold-highlight {
-    background: linear-gradient(to bottom, transparent 55%, #F2B705 55%, #F2B705 80%, transparent 80%);
+    background: linear-gradient(to bottom, transparent 40%, #F2B705 40%, #F2B705 62%, transparent 62%);
     padding: 0 0.3em;
 }
 
@@ -185,7 +194,7 @@ figcaption {
 }
 
 /* Survey buttons (interactive element)
-   Colors match the chart: black, gold and gray */
+   Colors from the "Editorial dorado" palette: black, gold and gray */
 .survey-prompt {
     font-family: "Montserrat", sans-serif;
     font-size: 0.85rem;
@@ -196,7 +205,7 @@ figcaption {
     margin: 2.5rem 0 0 0;
 }
 
-   .survey-buttons {
+.survey-buttons {
     display: flex;
     flex-wrap: wrap;
     gap: 0.75rem;
@@ -270,24 +279,24 @@ section li {
     line-height: 1.8;
 }
 
-/* Sidebar next to the map */
+/* Sidebar in the Voices section */
 .sidebar {
     background-color: #f5f5f5;
     border-top: 6px solid #F2B705;
-    padding: 1.25rem;
+    padding: 1.5rem 2rem;
     margin-bottom: 1.5rem;
 }
 
 .sidebar h3 {
     font-family: "Montserrat", sans-serif;
-    font-size: 1.1rem;
+    font-size: 1.35rem;
     font-weight: 700;
     margin-bottom: 0.75rem;
 }
 
 .sidebar li {
     font-family: "Montserrat", sans-serif;
-    font-size: 0.9rem;
+    font-size: 1.05rem;
     line-height: 1.5;
     margin-bottom: 0.6rem;
 }
@@ -316,22 +325,44 @@ section li {
     margin-top: 2rem;
 }
 
-/* Bookshelf: 74 books, one per candidate. They react to the survey buttons */
+/* Bookshelf: 74 books, one per candidate. They react to the survey buttons
+   Two shelves inside a bookcase (side borders) */
 .shelf {
-    display: flex;
-    gap: 2px;
-    align-items: flex-end;
-    border-bottom: 6px solid #222222;
-    padding-top: 50px;
-    margin-top: 0rem;
+    border-left: 8px solid #222222;
+    border-right: 8px solid #222222;
+    margin-top: 1.5rem;
 }
 
+/* Each shelf: a row of books with a dark board underneath */
+.shelf-row {
+    display: flex;
+    gap: 3px;
+    align-items: flex-end;
+    border-bottom: 10px solid #222222;
+    padding: 20px 6px 0 6px;
+}
+
+/* Each book: a spine with two light bands, like the lettering on real book spines */
 .book {
     flex: 1;
-    height: 40px;
-    background-color: #dddddd;
-    border-radius: 2px 2px 0 0;
+    height: 60px;
+    background-color: #d6d3d1;
+    background-image: linear-gradient(to bottom, transparent 10%, rgba(255, 255, 255, 0.5) 10%, rgba(255, 255, 255, 0.5) 14%, transparent 14%, transparent 84%, rgba(255, 255, 255, 0.5) 84%, rgba(255, 255, 255, 0.5) 88%, transparent 88%);
+    border-radius: 1px 1px 0 0;
     transition: background-color 0.5s, transform 0.8s, opacity 0.8s;
+}
+
+/* Different heights so the books don't look like bars */
+.book:nth-child(3n) {
+    height: 50px;
+}
+
+.book:nth-child(4n) {
+    height: 66px;
+}
+
+.book:nth-child(7n) {
+    height: 55px;
 }
 
 .shelf.show-review .book.review {
@@ -345,7 +376,7 @@ section li {
 /* The 17 books of the "Open to removal" group lift off the shelf and fade out */
 .shelf.show-removal .book.removal {
     background-color: #A8A29E;
-    transform: translateY(-50px);
+    transform: translateY(-40px);
     opacity: 0;
 }
 
@@ -354,4 +385,27 @@ section li {
     font-size: 0.8rem;
     color: #555555;
     margin-top: 0.5rem;
+}
+
+/* Map frame: same gold top border as the sidebar, so the white map doesn't blend into the page */
+.chart {
+    border-top: 6px solid #F2B705;
+    border-bottom: 1px solid #dddddd;
+    padding-top: 1rem;
+    margin: 2rem 0;
+}
+
+/* Map title and description in the page fonts (Datawrapper's free plan only uses Roboto) */
+.chart-title {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.chart-description {
+    font-family: "Montserrat", sans-serif;
+    font-size: 1rem;
+    color: #555555;
+    line-height: 1.5;
 }
